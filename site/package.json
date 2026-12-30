@@ -1,0 +1,20 @@
+{
+  "name": "site",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "node --test ../infra/modules/contact-api/lambda/index.test.mjs ../infra/modules/static-site/edge.test.mjs",
+    "deploy": "./scripts/deploy.sh"
+  },
+  "dependencies": {
+    "astro": "^7.5.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+---
+import type { Copy } from '../lib/i18n';
+
+interface Props {
+  copy: Copy;
+}
+
+const { about } = Astro.props.copy;
+---
+
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container columns">
+    <h2 id="about-title">{about.title}</h2>
+    <div>{about.paragraphs.map((paragraph) => <p>{paragraph}</p>)}</div>
+  </div>
+</section>

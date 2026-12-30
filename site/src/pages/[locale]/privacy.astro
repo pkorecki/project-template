@@ -1,0 +1,8 @@
+---
+import PrivacyPage from '../../components/PrivacyPage.astro';
+import { localePaths } from '../../lib/i18n';
+
+export const getStaticPaths = localePaths;
+---
+
+<PrivacyPage locale={Astro.params.locale} />

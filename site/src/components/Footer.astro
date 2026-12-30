@@ -1,0 +1,19 @@
+---
+import { pagePath, type Copy } from '../lib/i18n';
+import { project } from '../lib/project';
+
+interface Props {
+  locale: string;
+  copy: Copy;
+}
+
+const { locale, copy } = Astro.props;
+---
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>{copy.footer.tagline}</p>
+    <p>© {new Date().getFullYear()} {project.name}</p>
+    <a href={pagePath('privacy', locale)}>{copy.nav.privacy}</a>
+  </div>
+</footer>

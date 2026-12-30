@@ -1,0 +1,92 @@
+{
+  "languageName": "English",
+  "meta": {
+    "title": "{name} | Example site",
+    "description": "A short description of {name} for search engines."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "main": "Main navigation",
+    "language": "Language selection",
+    "features": "Features",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy policy",
+    "home": "Home page"
+  },
+  "hero": {
+    "title": "One sentence about what {name} gives people",
+    "lead": "Two sentences of detail: who this project is for and which problem it solves.",
+    "primary": "Contact us",
+    "secondary": "See features"
+  },
+  "features": {
+    "title": "What we offer",
+    "intro": "A short introduction to the three most important features.",
+    "items": [
+      {
+        "title": "First feature",
+        "body": "Describe what the user gains, not only what it does."
+      },
+      {
+        "title": "Second feature",
+        "body": "Describe what the user gains, not only what it does."
+      },
+      {
+        "title": "Third feature",
+        "body": "Describe what the user gains, not only what it does."
+      }
+    ]
+  },
+  "about": {
+    "title": "About us",
+    "paragraphs": [
+      "Say who is behind the project and why people can trust it.",
+      "Add specifics: experience, past work, the way you work."
+    ]
+  },
+  "contact": {
+    "title": "Get in touch",
+    "intro": "Tell us briefly what you need. We will reply to the email address you provide.",
+    "direct": "Prefer to write directly?",
+    "form": {
+      "name": {
+        "label": "Full name",
+        "placeholder": "e.g. Anna Kowalska"
+      },
+      "company": {
+        "label": "Company (optional)",
+        "placeholder": "e.g. Example Ltd."
+      },
+      "email": {
+        "label": "Email address",
+        "placeholder": "e.g. anna@example.com"
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "What do you need?"
+      },
+      "required": "Fields marked * are required.",
+      "privacyPrefix": "By sending the form you confirm you have read the",
+      "privacyLink": "privacy policy"
+    },
+    "messages": {
+      "submit": "Send enquiry",
+      "sending": "Sending…",
+      "success": "Thank you! Your enquiry has been sent. We will reply to the email address provided.",
+      "turnstileLoading": "Loading security check…",
+      "turnstileError": "The form security check could not load. Refresh the page or write to {email}.",
+      "configError": "The form is not configured yet. Please write to {email}.",
+      "networkError": "Could not reach the server. Check your connection and try again, or write to {email}.",
+      "errors": {
+        "validation": "Please check the fields: name, email and message are required.",
+        "captcha": "The security verification failed. Refresh the page and try again.",
+        "server": "Your enquiry could not be sent. Please write directly to {email}.",
+        "default": "Something went wrong. Please try again or write to {email}."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "A short description of the project."
+  }
+}

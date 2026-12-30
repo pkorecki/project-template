@@ -1,0 +1,50 @@
+---
+import '../styles/global.css';
+import Footer from './Footer.astro';
+import Header from './Header.astro';
+import { pagePath, type Copy, type Page } from '../lib/i18n';
+import { cfBeaconToken, project } from '../lib/project';
+
+interface Props {
+  locale: string;
+  page: Page;
+  title: string;
+  description: string;
+  copy: Copy;
+}
+
+const { locale, page, title, description, copy } = Astro.props;
+const absolute = (l: string) => new URL(pagePath(page, l), Astro.site);
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={absolute(locale)} />
+    {project.locales.map((l) => <link rel="alternate" hreflang={l} href={absolute(l)} />)}
+    <link rel="alternate" hreflang="x-default" href={absolute(project.defaultLocale)} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{copy.nav.skip}</a>
+    <Header locale={locale} page={page} copy={copy} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer locale={locale} copy={copy} />
+    {
+      cfBeaconToken && (
+        <script
+          is:inline
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: cfBeaconToken })}
+        />
+      )
+    }
+  </body>
+</html>

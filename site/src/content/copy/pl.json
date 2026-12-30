@@ -1,0 +1,92 @@
+{
+  "languageName": "Polski",
+  "meta": {
+    "title": "{name} | Strona przykładowa",
+    "description": "Krótki opis projektu {name} dla wyszukiwarek."
+  },
+  "nav": {
+    "skip": "Przejdź do treści",
+    "main": "Nawigacja główna",
+    "language": "Wybór języka",
+    "features": "Możliwości",
+    "about": "O nas",
+    "contact": "Kontakt",
+    "privacy": "Polityka prywatności",
+    "home": "Strona główna"
+  },
+  "hero": {
+    "title": "Jedno zdanie o tym, co daje {name}",
+    "lead": "Dwa zdania rozwinięcia: dla kogo jest ten projekt i jaki problem rozwiązuje.",
+    "primary": "Napisz do nas",
+    "secondary": "Zobacz możliwości"
+  },
+  "features": {
+    "title": "Co oferujemy",
+    "intro": "Krótkie wprowadzenie do trzech najważniejszych możliwości.",
+    "items": [
+      {
+        "title": "Pierwsza możliwość",
+        "body": "Opisz korzyść dla użytkownika, a nie samą funkcję."
+      },
+      {
+        "title": "Druga możliwość",
+        "body": "Opisz korzyść dla użytkownika, a nie samą funkcję."
+      },
+      {
+        "title": "Trzecia możliwość",
+        "body": "Opisz korzyść dla użytkownika, a nie samą funkcję."
+      }
+    ]
+  },
+  "about": {
+    "title": "O nas",
+    "paragraphs": [
+      "Napisz, kto stoi za projektem i dlaczego warto mu zaufać.",
+      "Dodaj konkrety: doświadczenie, realizacje, sposób pracy."
+    ]
+  },
+  "contact": {
+    "title": "Porozmawiajmy",
+    "intro": "Opisz krótko, czego potrzebujesz. Odpowiemy na podany adres e-mail.",
+    "direct": "Wolisz napisać bezpośrednio?",
+    "form": {
+      "name": {
+        "label": "Imię i nazwisko",
+        "placeholder": "np. Anna Kowalska"
+      },
+      "company": {
+        "label": "Firma (opcjonalnie)",
+        "placeholder": "np. Przykład Sp. z o.o."
+      },
+      "email": {
+        "label": "Adres e-mail",
+        "placeholder": "np. anna@example.com"
+      },
+      "message": {
+        "label": "Wiadomość",
+        "placeholder": "Czego potrzebujesz?"
+      },
+      "required": "Pola oznaczone * są wymagane.",
+      "privacyPrefix": "Wysyłając formularz, potwierdzasz zapoznanie się z",
+      "privacyLink": "polityką prywatności"
+    },
+    "messages": {
+      "submit": "Wyślij zapytanie",
+      "sending": "Wysyłanie…",
+      "success": "Dziękujemy! Zapytanie zostało wysłane. Odpowiemy na podany adres e-mail.",
+      "turnstileLoading": "Ładowanie zabezpieczenia…",
+      "turnstileError": "Nie udało się załadować zabezpieczenia formularza. Odśwież stronę lub napisz na {email}.",
+      "configError": "Formularz nie jest jeszcze skonfigurowany. Napisz na {email}.",
+      "networkError": "Nie udało się połączyć z serwerem. Sprawdź połączenie i spróbuj ponownie lub napisz na {email}.",
+      "errors": {
+        "validation": "Sprawdź poprawność pól: imię, e-mail i wiadomość są wymagane.",
+        "captcha": "Weryfikacja bezpieczeństwa nie powiodła się. Odśwież stronę i spróbuj ponownie.",
+        "server": "Nie udało się wysłać zapytania. Napisz bezpośrednio na {email}.",
+        "default": "Coś poszło nie tak. Spróbuj ponownie lub napisz na {email}."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Krótki opis projektu."
+  }
+}

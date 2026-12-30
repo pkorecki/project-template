@@ -1,0 +1,67 @@
+---
+import { pagePath, type Copy } from '../lib/i18n';
+import { contactEndpoint, project, turnstileSiteKey } from '../lib/project';
+
+interface Props {
+  locale: string;
+  copy: Copy;
+}
+
+const { locale, copy } = Astro.props;
+const { form, messages, ...contact } = copy.contact;
+---
+
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="container columns">
+    <div>
+      <h2 id="contact-title">{contact.title}</h2>
+      <p>{contact.intro}</p>
+      <p>
+        {contact.direct}<br />
+        <a href={`mailto:${project.contactEmail}`}>{project.contactEmail}</a>
+      </p>
+    </div>
+
+    {/* The length limits match infra/modules/contact-api/lambda/index.mjs. */}
+    <form
+      class="form"
+      data-contact-form
+      data-endpoint={contactEndpoint}
+      data-locale={locale}
+      data-messages={JSON.stringify(messages)}
+      novalidate
+    >
+      <div class="field">
+        <label for="contact-name">{form.name.label} <span aria-hidden="true">*</span></label>
+        <input id="contact-name" name="name" type="text" required maxlength="120" autocomplete="name" placeholder={form.name.placeholder} />
+      </div>
+      <div class="field">
+        <label for="contact-company">{form.company.label}</label>
+        <input id="contact-company" name="company" type="text" maxlength="200" autocomplete="organization" placeholder={form.company.placeholder} />
+      </div>
+      <div class="field">
+        <label for="contact-email">{form.email.label} <span aria-hidden="true">*</span></label>
+        <input id="contact-email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder={form.email.placeholder} />
+      </div>
+      <div class="field">
+        <label for="contact-message">{form.message.label} <span aria-hidden="true">*</span></label>
+        <textarea id="contact-message" name="message" rows="6" required maxlength="5000" placeholder={form.message.placeholder}></textarea>
+      </div>
+      <p class="form__note">{form.required}</p>
+
+      <div data-turnstile-slot data-sitekey={turnstileSiteKey} data-language={locale}></div>
+      <p class="form__note" data-turnstile-status aria-live="polite">{messages.turnstileLoading}</p>
+
+      <button class="button" type="submit" data-submit>{messages.submit}</button>
+      <p class="form__note">
+        {form.privacyPrefix} <a href={pagePath('privacy', locale)}>{form.privacyLink}</a>.
+      </p>
+      <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<script>
+  import { initContactForm } from '../scripts/contact-form';
+  initContactForm();
+</script>

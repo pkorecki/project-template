@@ -1,0 +1,9 @@
+schema: spec-driven
+
+# Replace the first sentence with one about your project.
+context: |
+  A static multilingual website with a contact form.
+  Project values are in project.config.json. Architecture is in docs/architecture.md.
+  Terraform runs only on a developer's machine, never in CI.
+  The website deploys through GitHub Actions after a merge to main.
+  Prefer free tiers and state the cost of any paid service.

@@ -1,0 +1,28 @@
+---
+import About from './About.astro';
+import Contact from './Contact.astro';
+import Features from './Features.astro';
+import Hero from './Hero.astro';
+import Layout from './Layout.astro';
+import { getCopy } from '../lib/i18n';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const copy = await getCopy(locale);
+---
+
+<Layout
+  locale={locale}
+  page="home"
+  title={copy.meta.title}
+  description={copy.meta.description}
+  copy={copy}
+>
+  <Hero copy={copy} />
+  <Features copy={copy} />
+  <About copy={copy} />
+  <Contact locale={locale} copy={copy} />
+</Layout>

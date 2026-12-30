@@ -1,0 +1,24 @@
+{
+  "name": "sample-app",
+  "displayName": "Sample App",
+  "domain": "sample-app.test",
+  "locales": [
+    "pl",
+    "en"
+  ],
+  "defaultLocale": "pl",
+  "aws": {
+    "accountId": "123456789012",
+    "region": "eu-north-1"
+  },
+  "github": {
+    "repository": "sample-owner/sample-app",
+    "oidcSubject": "repo:sample-owner@11/sample-app@22:ref:refs/heads/main",
+    "createOidcProvider": true
+  },
+  "email": {
+    "contact": "contact",
+    "sender": "no-reply",
+    "retentionDays": 730
+  }
+}

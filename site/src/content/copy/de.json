@@ -1,0 +1,92 @@
+{
+  "languageName": "Deutsch",
+  "meta": {
+    "title": "{name} | Beispielseite",
+    "description": "Eine kurze Beschreibung von {name} für Suchmaschinen."
+  },
+  "nav": {
+    "skip": "Zum Inhalt springen",
+    "main": "Hauptnavigation",
+    "language": "Sprachauswahl",
+    "features": "Leistungen",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "privacy": "Datenschutzerklärung",
+    "home": "Startseite"
+  },
+  "hero": {
+    "title": "Ein Satz dazu, was {name} bietet",
+    "lead": "Zwei Sätze mit Details: für wen dieses Projekt ist und welches Problem es löst.",
+    "primary": "Kontakt aufnehmen",
+    "secondary": "Leistungen ansehen"
+  },
+  "features": {
+    "title": "Was wir bieten",
+    "intro": "Eine kurze Einführung in die drei wichtigsten Leistungen.",
+    "items": [
+      {
+        "title": "Erste Leistung",
+        "body": "Beschreiben Sie den Nutzen, nicht nur die Funktion."
+      },
+      {
+        "title": "Zweite Leistung",
+        "body": "Beschreiben Sie den Nutzen, nicht nur die Funktion."
+      },
+      {
+        "title": "Dritte Leistung",
+        "body": "Beschreiben Sie den Nutzen, nicht nur die Funktion."
+      }
+    ]
+  },
+  "about": {
+    "title": "Über uns",
+    "paragraphs": [
+      "Schreiben Sie, wer hinter dem Projekt steht und warum man ihm vertrauen kann.",
+      "Nennen Sie Konkretes: Erfahrung, Projekte, Arbeitsweise."
+    ]
+  },
+  "contact": {
+    "title": "Sprechen wir miteinander",
+    "intro": "Beschreiben Sie kurz, was Sie brauchen. Wir antworten an die angegebene E-Mail-Adresse.",
+    "direct": "Lieber direkt schreiben?",
+    "form": {
+      "name": {
+        "label": "Vor- und Nachname",
+        "placeholder": "z. B. Anna Kowalska"
+      },
+      "company": {
+        "label": "Unternehmen (optional)",
+        "placeholder": "z. B. Beispiel GmbH"
+      },
+      "email": {
+        "label": "E-Mail-Adresse",
+        "placeholder": "z. B. anna@example.com"
+      },
+      "message": {
+        "label": "Nachricht",
+        "placeholder": "Was brauchen Sie?"
+      },
+      "required": "Mit * markierte Felder sind Pflichtfelder.",
+      "privacyPrefix": "Hinweise zur Verarbeitung Ihrer Daten finden Sie in der",
+      "privacyLink": "Datenschutzerklärung"
+    },
+    "messages": {
+      "submit": "Anfrage senden",
+      "sending": "Wird gesendet…",
+      "success": "Vielen Dank! Ihre Anfrage wurde gesendet. Wir antworten an die angegebene E-Mail-Adresse.",
+      "turnstileLoading": "Sicherheitsprüfung wird geladen…",
+      "turnstileError": "Die Sicherheitsprüfung konnte nicht geladen werden. Seite aktualisieren oder an {email} schreiben.",
+      "configError": "Das Formular ist noch nicht eingerichtet. Bitte an {email} schreiben.",
+      "networkError": "Der Server ist nicht erreichbar. Verbindung prüfen und erneut versuchen oder an {email} schreiben.",
+      "errors": {
+        "validation": "Bitte prüfen Sie die Felder: Name, E-Mail und Nachricht sind erforderlich.",
+        "captcha": "Die Sicherheitsprüfung ist fehlgeschlagen. Seite aktualisieren und erneut versuchen.",
+        "server": "Die Anfrage konnte nicht gesendet werden. Bitte direkt an {email} schreiben.",
+        "default": "Etwas ist schiefgelaufen. Bitte erneut versuchen oder an {email} schreiben."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Eine kurze Beschreibung des Projekts."
+  }
+}

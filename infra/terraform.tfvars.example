@@ -1,0 +1,5 @@
+# Copy to terraform.tfvars, which Git ignores.
+# The Cloudflare API token does not belong here: export CLOUDFLARE_API_TOKEN.
+cloudflare_account_id = "your-cloudflare-account-id"
+cloudflare_zone_id    = "your-cloudflare-zone-id"
+contact_forward_email = "you@example.com"

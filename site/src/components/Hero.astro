@@ -1,0 +1,20 @@
+---
+import type { Copy } from '../lib/i18n';
+
+interface Props {
+  copy: Copy;
+}
+
+const { hero } = Astro.props.copy;
+---
+
+<section class="hero">
+  <div class="container">
+    <h1>{hero.title}</h1>
+    <p class="lead">{hero.lead}</p>
+    <div class="actions">
+      <a class="button" href="#contact">{hero.primary}</a>
+      <a class="button button--secondary" href="#features">{hero.secondary}</a>
+    </div>
+  </div>
+</section>

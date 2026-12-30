@@ -1,0 +1,31 @@
+---
+import { render } from 'astro:content';
+import Layout from './Layout.astro';
+import { getCopy, getPrivacy, pagePath } from '../lib/i18n';
+import { project } from '../lib/project';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const copy = await getCopy(locale);
+const privacy = await getPrivacy(locale);
+const { Content } = await render(privacy);
+---
+
+<Layout
+  locale={locale}
+  page="privacy"
+  title={`${privacy.data.title} | ${project.name}`}
+  description={privacy.data.description}
+  copy={copy}
+>
+  <article class="section container prose">
+    <h1>{privacy.data.title}</h1>
+    {privacy.data.draftNotice && <p class="notice" role="note">{privacy.data.draftNotice}</p>}
+    <Content />
+    <p>{copy.nav.contact}: <a href={`mailto:${project.contactEmail}`}>{project.contactEmail}</a></p>
+    <p><a href={pagePath('home', locale)}>← {copy.nav.home}</a></p>
+  </article>
+</Layout>

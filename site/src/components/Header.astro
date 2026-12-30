@@ -1,0 +1,44 @@
+---
+import { getCopy, pagePath, type Copy, type Page } from '../lib/i18n';
+import { project } from '../lib/project';
+
+interface Props {
+  locale: string;
+  page: Page;
+  copy: Copy;
+}
+
+const { locale, page, copy } = Astro.props;
+const home = pagePath('home', locale);
+const languages = await Promise.all(
+  project.locales.map(async (code) => ({ code, name: (await getCopy(code)).languageName })),
+);
+---
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="wordmark" href={home}>{project.name}</a>
+    <nav class="header__nav" aria-label={copy.nav.main}>
+      <a href={`${home}#features`}>{copy.nav.features}</a>
+      <a href={`${home}#about`}>{copy.nav.about}</a>
+      <a href={`${home}#contact`}>{copy.nav.contact}</a>
+    </nav>
+    {
+      languages.length > 1 && (
+        <nav class="languages" aria-label={copy.nav.language}>
+          {languages.map(({ code, name }) => (
+            <a
+              href={pagePath(page, code)}
+              hreflang={code}
+              lang={code}
+              aria-label={name}
+              aria-current={code === locale ? 'true' : undefined}
+            >
+              {code.toUpperCase()}
+            </a>
+          ))}
+        </nav>
+      )
+    }
+  </div>
+</header>

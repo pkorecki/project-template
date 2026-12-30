@@ -1,0 +1,21 @@
+{
+  "name": "example-project",
+  "displayName": "Example Project",
+  "domain": "example.com",
+  "locales": ["pl", "en", "de"],
+  "defaultLocale": "pl",
+  "aws": {
+    "accountId": "000000000000",
+    "region": "eu-north-1"
+  },
+  "github": {
+    "repository": "example-owner/example-project",
+    "oidcSubject": "repo:example-owner@0/example-project@0:ref:refs/heads/main",
+    "createOidcProvider": true
+  },
+  "email": {
+    "contact": "contact",
+    "sender": "no-reply",
+    "retentionDays": 730
+  }
+}

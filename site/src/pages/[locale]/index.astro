@@ -1,0 +1,8 @@
+---
+import HomePage from '../../components/HomePage.astro';
+import { localePaths } from '../../lib/i18n';
+
+export const getStaticPaths = localePaths;
+---
+
+<HomePage locale={Astro.params.locale} />
