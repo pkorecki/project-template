@@ -16,7 +16,6 @@ module "static_site" {
   account_id          = local.config.aws.accountId
   acm_certificate_arn = aws_acm_certificate_validation.site.certificate_arn
   contact_origin      = local.contact_origin
-  tags                = local.tags
 
   depends_on = [terraform_data.config_guard]
 }

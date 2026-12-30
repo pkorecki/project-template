@@ -32,9 +32,3 @@ variable "contact_origin" {
   description = "Contact form origin without a trailing slash, added to the content security policy."
   type        = string
 }
-
-variable "tags" {
-  description = "Common tags applied to resources that support them."
-  type        = map(string)
-  default     = {}
-}
