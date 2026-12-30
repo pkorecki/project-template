@@ -43,5 +43,5 @@ Why the template looks the way it does. Change any of these when your project ne
 ## Known limitations
 
 - There is no custom 404 page. A missing address shows S3's access denied error, as in the reference project.
-- `validate` does not check Terraform. Run the commands from `AGENTS.md` locally.
+- `validate` does not check Terraform. Run the commands from [docs/agents/infrastructure.md](agents/infrastructure.md#checks) locally.
 - The privacy texts are drafts and need a legal review.

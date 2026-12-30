@@ -65,5 +65,6 @@ The privacy texts have a `[retention period]` placeholder. Fill it in and keep i
 | `infra/bootstrap/` | One-time setup of the Terraform state bucket |
 | `.github/workflows/` | Pull request checks and deployment |
 | `openspec/` | Specifications and planned changes |
-| `AGENTS.md` | Rules for coding agents; `CLAUDE.md` points to it |
+| `AGENTS.md` | Entry point for coding agents; `CLAUDE.md` points to it |
 | `docs/` | Architecture and decisions |
+| `docs/agents/` | Detailed agent rules by topic: infrastructure, website and workflow |
