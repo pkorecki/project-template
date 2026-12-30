@@ -177,7 +177,7 @@ Revert the pull request on GitHub and merge the revert. The deployment then publ
 6. Remove the Lambda test from the `test` script in `site/package.json`, and `Contact` from `site/src/components/HomePage.astro`.
 7. Point the contact links in `Header.astro` and `Hero.astro` somewhere else, and remove the form texts from `site/src/content.config.ts`, `site/src/content/copy/` and `site/src/content/privacy/`.
 
-Then run the checks from [AGENTS.md](AGENTS.md#checks).
+Then run the checks from [docs/agents/workflow.md](docs/agents/workflow.md#checks).
 
 ## Problems
 
