@@ -6,7 +6,7 @@ Rules for changing the infrastructure. Read [decisions.md](../decisions.md) befo
 
 - **Terraform runs only on a person's machine.** Only a person decides to run `terraform apply`. Never add Terraform to GitHub Actions.
 - Do not run `apply`, `destroy`, `import` or `state` commands unless the user asks for that exact run. `plan` is fine to verify a change.
-- Use the region from `project.config.json`. The only exception is the CloudFront certificate, which must be in `us-east-1`.
+- Use the region from `project.config.json`. For AWS, `eu-north-1` is the preferred region. The only exception is the CloudFront certificate, which must be in `us-east-1`.
 - Say what a new service costs before adding it. Prefer free tiers.
 - Do not bypass the guards in Terraform: `allowed_account_ids` stops a run in the wrong AWS account, and the config guard rejects example values and unsafe OIDC subjects.
 - No on/off switches for features. Remove a feature by deleting its resources; [RUNBOOK.md](../../RUNBOOK.md#removing-the-contact-form) covers the contact form.
