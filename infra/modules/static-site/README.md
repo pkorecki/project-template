@@ -20,7 +20,6 @@ Cloudflare, so the caller passes a validated `acm_certificate_arn`.
 | `account_id` | AWS account ID (keeps the bucket name unique) |
 | `acm_certificate_arn` | Validated ACM certificate ARN |
 | `contact_origin` | Contact form origin, added to the CSP |
-| `tags` | Common tags |
 
 ## Outputs
 

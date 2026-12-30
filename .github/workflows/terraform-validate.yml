@@ -23,7 +23,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Terraform
-        uses: hashicorp/setup-terraform@v3
+        uses: hashicorp/setup-terraform@b9cd54a3c349d3f38e8881555d616ced269862dd # v3
         with:
           terraform_version: "1.17.3"
 
@@ -44,16 +44,20 @@ jobs:
         run: terraform test
 
       - name: Set up TFLint
-        uses: terraform-linters/setup-tflint@v4
+        uses: terraform-linters/setup-tflint@90f302c255ef959cbfb4bd10581afecdb7ece3e6 # v4
         with:
           tflint_version: latest
+
+      - name: Init TFLint plugins
+        working-directory: infra
+        run: tflint --init
 
       - name: Run TFLint
         working-directory: infra
         run: tflint --recursive
 
       - name: Run Checkov
-        uses: bridgecrewio/checkov-action@v12
+        uses: bridgecrewio/checkov-action@fdf85bc60e61da6ec67adebb33609976e3ad7c31 # v12
         with:
           directory: infra
           soft_fail: true
